@@ -67,6 +67,16 @@ public class Parte12_Funzioni {
 		// r = 4; // Errore: sotto il return non si può più eseguire nulla. 
 	}
 	
+	// La funzione fattoriale
+	static int fattoriale(int n) {
+		int risultato = 1;
+		int i;
+		for (i = 1 ; i <= n ; i++) {
+			risultato = risultato * i;
+		}
+		return risultato;
+	}
+	
 	// Una funzione con tipo risultato stringa. 
 	static String raddoppiaParola(String s) {
 		return s+s;
@@ -115,7 +125,19 @@ public class Parte12_Funzioni {
 		
 		return 0; // Bozza da correggere
 	}
-
+	
+	static double esercizioPolinomio(double[] coeff, double x) {
+		// Si supponga che il vettore coeff contenga i coefficienti di un
+		// polinomio, e che x sia un numero dato.
+		//
+		// Si calcoli quindi il valore del polinomio in quel punto:
+		// 		coeff[0] + coeff[1]*x + coeff[2]*x*x + ... 
+		
+		// TODO
+		
+		return 0; // Bozza da correggere
+	}
+	
 	static double esercizioVarianza1(double[] v) {
 		// Dato un vettore, si calcoli la sua varianza.
 		//

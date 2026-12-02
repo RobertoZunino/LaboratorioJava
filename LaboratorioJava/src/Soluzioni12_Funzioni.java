@@ -44,7 +44,25 @@ public class Soluzioni12_Funzioni {
 		
 		return m;
 	}
-
+	
+	static double esercizioPolinomio(double[] coeff, double x) {
+		// Si supponga che il vettore coeff contenga i coefficienti di un
+		// polinomio, e che x sia un numero dato.
+		//
+		// Si calcoli quindi il valore del polinomio in quel punto:
+		// 		coeff[0] + coeff[1]*x + coeff[2]*x*x + ... 
+		
+		double risultato = 0;
+		double potenzaX = 1;
+		int i;
+		for (i = 0 ; i < coeff.length ; i++) {
+			risultato = risultato + coeff[i] * potenzaX;
+			potenzaX = potenzaX * x;
+		}
+		
+		return risultato;
+	}
+	
 	static double esercizioVarianza1(double[] v) {
 		// Dato un vettore, si calcoli la sua varianza.
 		//
