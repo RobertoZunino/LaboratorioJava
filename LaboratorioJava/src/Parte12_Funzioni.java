@@ -16,6 +16,20 @@ public class Parte12_Funzioni {
 		// procedura.
 		esempioParametri(42, "una stringa", true);
 		
+		// In Java, i parametri vengono passati "per valore".
+		// Questo vuol dire che il passaggio dei parametri fa una *copia*
+		// del valore passato
+		int x = 42;
+		System.out.println("x = " + x);  // Stampa 42
+		esempioParametriIncremento(x);
+		System.out.println("x = " + x);  // Ancora 42
+		// Sopra, il parametro è passato come se dichiarassimo una nuova
+		// variabile per la copia
+		//		int y = x;
+		// Siccome la procedura vede solo la copia y e non x, la procedura
+		// non può modificare x, ma solo la sua copia.
+		
+		
 		// Le funzioni sono molto simili alle procedure. Anche queste sono
 		// blocchi di codice che vengono chiamati altrove. Inoltre, come le
 		// procedure, le funzioni possono prendere parametri.
@@ -46,6 +60,15 @@ public class Parte12_Funzioni {
 				+ ": a = " + a
 				+ ", s = " + s
 				+ ", b = " + b);
+	}
+	
+	// Le variabili usate come parametri (i "parametri formali") contengono
+	// una *copia* del valore passato al momento della chiamata a procedura.
+	static void esempioParametriIncremento(int y) {
+		System.out.println("Qui scrive esempioParametriIncremento() !");
+		System.out.println("Il mio parametro è y = " + y);
+		y++; // Incrementa la copia
+		System.out.println("Il mio parametro ora è y = " + y);
 	}
 	
 	// Le funzioni si dichiarano come
@@ -136,6 +159,26 @@ public class Parte12_Funzioni {
 		// TODO
 		
 		return 0; // Bozza da correggere
+	}
+	
+	static void esempioParametroVettore(int[] v) {
+		// Provate a chiamare questa funzione dal main() passando un
+		// opportuno vettore w di lunghezza > 0.
+		// 		esempioParametroVettore(w);
+		// Siccome il parametro viene passato per copia, questa procedura
+		// non può modificare v, ma vede solo la sua copia w, come se
+		// avessimo eseguito
+		//		int[] w = v;
+		// Tuttavia, siccome le variabili vettore contengono un
+		// *riferimento* al vettore e non il vettore stesso, modificare la
+		// componente w[i] è la stessa cosa di modificare v[i].
+		//
+		// Quindi: v (cioè il riferimento) non può essere cambiato, ma le
+		// sue componenti invece possono esserlo.
+		//
+		// Osservate questo fenomeno con un piccolo esperimento.
+		
+		v[0] = v[0] + 100;
 	}
 	
 	static double esercizioVarianza1(double[] v) {
