@@ -37,7 +37,7 @@ public class Parte12_Funzioni {
 		// ritorno, e possono essere chiamate come espressioni.
 		
 		int risultato = esempioFunzione("poffarbacco!", 45) + 900;
-		System.out.println("La funzione ha restituito " + risultato);
+		System.out.println("Il valore restituito della funzione più 900 è " + risultato);
 		
 		// Infine, si noti che le funzioni possono anche restituire valori
 		// diversi se chiamate ripetutamente con gli stessi parametri.
@@ -166,14 +166,14 @@ public class Parte12_Funzioni {
 		// opportuno vettore w di lunghezza > 0.
 		// 		esempioParametroVettore(w);
 		// Siccome il parametro viene passato per copia, questa procedura
-		// non può modificare v, ma vede solo la sua copia w, come se
+		// non può modificare w, ma vede solo la sua copia v, come se
 		// avessimo eseguito
-		//		int[] w = v;
+		//		int[] v = w;
 		// Tuttavia, siccome le variabili vettore contengono un
 		// *riferimento* al vettore e non il vettore stesso, modificare la
-		// componente w[i] è la stessa cosa di modificare v[i].
+		// componente v[i] è la stessa cosa di modificare w[i].
 		//
-		// Quindi: v (cioè il riferimento) non può essere cambiato, ma le
+		// Quindi: w (cioè il riferimento) non può essere cambiato, ma le
 		// sue componenti invece possono esserlo.
 		//
 		// Osservate questo fenomeno con un piccolo esperimento.
