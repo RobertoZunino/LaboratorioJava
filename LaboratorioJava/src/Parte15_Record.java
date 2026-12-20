@@ -1,10 +1,10 @@
 
 public class Parte15_Record {
-
+	
 	public static void main(String[] args) {
 		introduzione();
 	}
-
+	
 	// Un "record" in Java è essenzialmente una ennupla di valori.
 	//
 	// I record possono essere usati per rappresentare i dati relativi a
@@ -83,7 +83,67 @@ public class Parte15_Record {
 			System.out.println(persone[i]);
 		}
 	}
+	
+	// ---------------------------------------------------------------------
 
+	// Un punto è rappresentato dalle sue coordinate cartesiane.
+	record Punto(double x, double y) {}
+	// Un triangolo è rappresentato dai vuoi vertici.
+	record Triangolo(Punto a, Punto b, Punto c) {}
+	
+	static double esercizioDistanza(Punto p, Punto q) {
+		// Calcolate la distanza tra due punti.
+		// Usate Math.sqrt() per la radice.
+		
+		// TODO
+		
+		return 0; // Bozza, da correggere.
+	}
+	
+	static Punto esercizioPuntoVicino(Punto centro, Punto[] v) {
+		// Trovate il punto nel vettore più vicino al centro.
+		// Potete assumere che il vettore sia non vuoto.
+		
+		// TODO
+		
+		return null; // Bozza, da correggere.
+	}
+	
+	static double esercizioPerimetro(Triangolo t) {
+		// Calcolate il perimetro.
+		
+		// TODO
+		
+		return 0; // Bozza, da correggere.
+	}
+
+	static Punto esercizioRotazione(Punto p, double angolo) {
+		// Ruotate il punto attorno all'origine del piano.
+		// L'angolo è in radianti, in senso antiorario.
+		// Potete usare Math.sin() e Math.cos()
+		
+		// TODO
+		
+		return null; // Bozza, da correggere.
+	}
+	
+	static Triangolo esercizioRotazione(Triangolo t, double angolo) {
+		// Ruotate il triangolo attorno all'origine del piano, in modo
+		// analogo all'esercizio precedente.
+		
+		// TODO
+		
+		return null; // Bozza, da correggere.
+	}
+	
+	static void esercizioTestRotazione() {
+		// Provate a ruotare qualche triangolo e stampate il perimetro
+		// prima e dopo la rotazione. Se avete fatto giusto, il perimetro
+		// non dovrebbe cambiare (a meno di errori di arrotondamento).
+		
+		// TODO
+	}
+	
 	// ---------------------------------------------------------------------
 	
 	// Con i record, possiamo anche definire delle ennuple di "lunghezza 1".
@@ -138,6 +198,8 @@ public class Parte15_Record {
 		// Create opportune operazioni per consentire somme, prodotti
 		// e divisioni dove ha senso farlo (e non dove non avrebbe senso).
 		// Fate qualche test per le vostre nuove funzioni.
+		
+		// TODO
 	}
 	
 	// ---------------------------------------------------------------------
@@ -164,7 +226,7 @@ public class Parte15_Record {
 	record Add(Exp e1, Exp e2) implements Exp {}
 	record Sub(Exp e1, Exp e2) implements Exp {}
 	record Mul(Exp e1, Exp e2) implements Exp {}
-
+	
 	static void esempioExp() {
 		// Per creare un'espressione basta usare new ripetutamente.
 		
@@ -220,8 +282,8 @@ public class Parte15_Record {
 		Exp e =	new Mul(
 					new Lit(10),
 					new Add(
-							new Lit(1),
-							new Lit(7)
+						new Lit(1),
+						new Lit(7)
 					)
 				);
 		
